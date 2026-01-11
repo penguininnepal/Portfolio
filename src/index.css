@@ -1,0 +1,56 @@
+@import 'tailwindcss';
+
+.font-emblema-one-regular {
+  font-family: "Emblema One", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+.font-limelight-regular {
+  font-family: "Limelight", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+.font-jersey-10-regular {
+  font-family: "Jersey 10", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+.font-micro-5-regular {
+  font-family: "Micro 5", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+.text-shadow-2xl {
+  text-shadow: 4px 4px 10px rgba(59, 62, 67, 0.8); /* gray-500 */
+}
+.font-dm-serif-display-regular {
+  font-family: "DM Serif Display", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.font-dm-serif-display-regular-italic {
+  font-family: "DM Serif Display", serif;
+  font-weight: 400;
+  font-style: italic;
+}
+.font-monoton-regular {
+  font-family: "Monoton", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+.line-clamp-5 {
+  overflow: hidden;
+  display: -webkit-box;       /* legacy WebKit requirement */
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 5;      /* legacy WebKit property */
+  line-clamp: 5;              /* standardized property */
+}
+
+.line-clamp-3 {
+  overflow: hidden;
+  display: -webkit-box;       
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;      
+  line-clamp: 3;              
+}
